@@ -1522,10 +1522,6 @@
     color: var(--text-primary);
   }
 
-  #layout #cc #cc_lay_filter #cc_lay_filter_detail+div:has(img, small) {
-    display: none;
-  }
-
   #layout #cc #cc_lay_page {
     flex: 1;
     background-color: unset;
